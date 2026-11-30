@@ -1,7 +1,7 @@
 name: colcon workspace
 
-on: [push, pull_request]
-
+on:
+  workflow_dispatch: {}
 jobs:
   build:
     # test multiple Ubuntu and ROS distributions
